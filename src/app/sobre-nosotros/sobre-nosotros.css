@@ -1,0 +1,87 @@
+/* === CONTENEDOR GENERAL === */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* === HEADER === */
+.header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.header h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+    color: #2c3e50;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* === SECCIÓN PRINCIPAL === */
+.dos h2 {
+    font-size: 1.9rem;
+    color: #34495e;
+    margin-top: 2rem;
+}
+
+/* === TARJETAS DE INTEGRANTES === */
+.member {
+    background: #ffffff;
+    padding: 1.5rem;
+    margin: 1.2rem 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+.member h3 {
+    margin-bottom: 0.3rem;
+    color: #2c3e50;
+    font-size: 1.3rem;
+}
+
+.member p {
+    margin: 0.3rem 0;
+    color: #444;
+}
+
+/* === MODO OSCURO === */
+.dark-mode .container {
+    color: #e6e6e6;
+}
+
+.dark-mode .header h1 {
+    color: #f1f1f1;
+}
+
+.dark-mode .subtitle {
+    color: #cfcfcf;
+}
+
+.dark-mode .member {
+    background: #1e1e1e;
+    box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .member h3 {
+    color: #ffffff;
+}
+
+.dark-mode .member p {
+    color: #cfcfcf;
+}
+
+.dark-mode .dos h2 {
+    color: #f1f1f1;
+}

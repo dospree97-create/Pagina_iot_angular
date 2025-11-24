@@ -1,0 +1,79 @@
+/* Contenedor principal */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background: var(--card-bg);
+    border-radius: 20px;
+    box-shadow: var(--shadow-soft);
+    transition: background 0.3s ease, color 0.3s ease;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Animación */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Header */
+.header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    text-align: center;
+    color: var(--text-primary);
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--text-secondary);
+    margin-bottom: 25px;
+    font-size: 1rem;
+}
+
+/* Sección principal */
+.uno {
+    text-align: center;
+}
+
+.uno h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: var(--text-primary);
+}
+
+.uno p {
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* Caja placeholder */
+.placeholder {
+    margin: 30px auto 0 auto;
+    padding: 30px;
+    border-radius: 18px;
+    background: var(--surface);
+    box-shadow: var(--shadow-inner);
+    max-width: 650px;
+    transition: 0.3s ease;
+}
+
+.placeholder p {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+/* Hover para darle vida */
+.placeholder:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-soft-hover);
+}

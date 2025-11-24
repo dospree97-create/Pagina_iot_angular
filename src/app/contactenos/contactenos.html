@@ -1,0 +1,23 @@
+<!-- Ubicación: src/app/contactenos/contactenos.component.html -->
+<div class="container">
+    <header class="header">
+        <h1>Contáctenos</h1>
+        <p class="subtitle">Envíanos un mensaje ante cualquier inquietud y haremos los posible para responderte</p>
+    </header>
+
+    <section>
+        <form class="form-card" #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)">
+
+            <label>Nombre:</label>
+            <input type="text" name="nombre" ngModel required class="input" />
+
+            <label>Correo Electrónico:</label>
+            <input type="email" name="correo" ngModel required class="input" />
+
+            <label>Mensaje:</label>
+            <textarea name="mensaje" ngModel required rows="5" class="input"></textarea>
+
+            <button type="submit" class="btn">Enviar</button>
+        </form>
+    </section>
+
